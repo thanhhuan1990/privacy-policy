@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IQ Lab · Chính sách quyền riêng tư</title>
+<style>
+  :root { --ivory:#FAF6EE; --navy:#14213D; --text:#101B33; --taupe:#7A7568; --line:#DAD5C8; --accent:#A9472B; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--ivory); color:var(--text); font:16px/1.65 -apple-system, system-ui, "Segoe UI", sans-serif; }
+  main { max-width:680px; margin:0 auto; padding:40px 22px 64px; }
+  .brand { font:600 20px/1 Georgia, "Times New Roman", serif; color:var(--navy); text-decoration:none; }
+  h1 { font:600 36px/1.15 Georgia, "Times New Roman", serif; letter-spacing:-0.4px; margin:28px 0 8px; color:var(--navy); }
+  h2 { font-size:17px; margin:30px 0 6px; color:var(--navy); }
+  p, li { margin:6px 0; }
+  ul { padding-left:20px; }
+  a { color:var(--accent); }
+  .meta { color:var(--taupe); font-size:14px; }
+  footer { margin-top:44px; padding-top:16px; border-top:1px solid var(--line); color:var(--taupe); font-size:14px; }
+  footer a { color:var(--taupe); }
+</style>
+</head>
+<body>
+<main>
+<a class="brand" href="./">IQ Lab</a>
+<h1>Chính sách quyền riêng tư</h1>
+<p class="meta">Áp dụng từ 12/12/2026</p>
+<p>Chính sách này giải thích IQ Lab ("ứng dụng", "chúng tôi") thu thập dữ liệu gì, dùng để làm gì, lưu ở đâu và bạn có những quyền gì.</p>
+
+<h2>1. Dữ liệu chúng tôi thu thập</h2>
+<ul>
+  <li><b>Mã tài khoản.</b> Khi mở ứng dụng, bạn được tạo một tài khoản ẩn danh (Firebase Authentication). Nếu bạn chọn Đăng nhập với Apple, chúng tôi nhận mã người dùng Apple và tên (nếu bạn cho phép chia sẻ). Chúng tôi không nhận email hay mật khẩu Apple của bạn.</li>
+  <li><b>Dữ liệu bài đo.</b> Câu trả lời, thời gian trả lời, các lần tạm dừng hoặc rời màn hình trong lúc làm bài, kết quả (điểm ước lượng, khoảng, điểm 5 kỹ năng) và các câu đã gặp.</li>
+  <li><b>Lượt bài và giao dịch.</b> Mã giao dịch App Store, loại gói đã mua, lượt bài còn lại và hạn dùng. Việc thanh toán do Apple xử lý; chúng tôi không nhận thông tin thẻ hay tài khoản ngân hàng.</li>
+  <li><b>Luyện tập và cài đặt.</b> Điểm kinh nghiệm, chuỗi ngày luyện tập, lựa chọn nhắc nhở và các lựa chọn đồng ý của bạn.</li>
+  <li><b>Dữ liệu phân tích (chỉ khi bạn đồng ý).</b> Nếu bạn bật "Chia sẻ dữ liệu ẩn danh", Firebase Analytics ghi nhận cách dùng ứng dụng (màn hình đã mở, sự kiện, thông tin thiết bị chung). Mặc định tắt và bạn có thể tắt lại bất kỳ lúc nào.</li>
+</ul>
+<p>Ứng dụng không dùng quảng cáo, không theo dõi bạn trên ứng dụng hay trang web khác và không bán dữ liệu.</p>
+
+<h2>2. Mục đích sử dụng</h2>
+<ul>
+  <li>Chấm điểm bài đo và lưu lịch sử kết quả của bạn.</li>
+  <li>Cấp, trừ và đồng bộ lượt bài đã mua giữa các thiết bị dùng cùng tài khoản.</li>
+  <li>Không lặp lại câu bạn đã gặp và cho phép làm tiếp bài đang dở.</li>
+  <li>Hiệu chỉnh độ khó câu hỏi và thang điểm (dùng dữ liệu bài đo đã bỏ định danh).</li>
+  <li>Hỗ trợ khi bạn liên hệ và xử lý yêu cầu xóa dữ liệu.</li>
+</ul>
+
+<h2>3. Lưu trữ</h2>
+<p>Bài đo được chấm ngay trên iPhone. Dữ liệu tài khoản, kết quả, lượt bài và phiên làm bài được lưu trên máy và đồng bộ lên Google Cloud Firestore đặt tại Singapore (khu vực asia-southeast1), do Google cung cấp, để bạn không mất dữ liệu khi cài lại ứng dụng hoặc đổi máy (đổi máy cần Đăng nhập với Apple). Dữ liệu được truyền qua kết nối mã hóa và chỉ tài khoản của bạn đọc được dữ liệu của chính bạn.</p>
+<p>Chúng tôi giữ dữ liệu trong thời gian tài khoản còn hoạt động. Khi bạn xóa tài khoản, dữ liệu trên Firestore bị xóa ngay; bản sao lưu kỹ thuật của nhà cung cấp (nếu có) tự xoá theo chu kỳ của họ.</p>
+
+<h2>4. Bên thứ ba</h2>
+<ul>
+  <li><b>Google Firebase</b> (Authentication, Firestore, Analytics khi bạn đồng ý): lưu trữ và xử lý dữ liệu theo chỉ dẫn của chúng tôi.</li>
+  <li><b>Apple</b>: Đăng nhập với Apple và thanh toán qua App Store, theo chính sách quyền riêng tư của Apple.</li>
+</ul>
+<p>Chúng tôi chỉ cung cấp dữ liệu cho cơ quan nhà nước khi pháp luật yêu cầu.</p>
+
+<h2>5. Quyền của bạn</h2>
+<ul>
+  <li>Xem và tải dữ liệu: Cài đặt › Tải dữ liệu của tôi.</li>
+  <li>Rút lại đồng ý phân tích: Cài đặt.</li>
+  <li>Xóa tài khoản và toàn bộ dữ liệu: Cài đặt › Xóa tài khoản và dữ liệu, hoặc theo <a href="delete-account.html">hướng dẫn này</a>.</li>
+  <li>Yêu cầu khác về dữ liệu cá nhân (sửa, hạn chế xử lý, khiếu nại): gửi email tới địa chỉ bên dưới. Chúng tôi phản hồi trong vòng 30 ngày.</li>
+</ul>
+
+<h2>6. Độ tuổi</h2>
+<p>IQ Lab dành cho người từ 18 tuổi. Chúng tôi không cố ý thu thập dữ liệu của người dưới 18 tuổi; nếu phát hiện, chúng tôi sẽ xóa.</p>
+
+<h2>7. Về kết quả</h2>
+<p>Kết quả là IQ ước lượng kèm khoảng tin cậy, theo thang điểm sơ bộ sẽ được hiệu chỉnh dần theo người dùng app. Kết quả không phải đánh giá lâm sàng và không dùng để chẩn đoán.</p>
+
+<h2>8. Thay đổi</h2>
+<p>Khi chính sách thay đổi đáng kể, chúng tôi thông báo trong ứng dụng và cập nhật ngày áp dụng ở đầu trang.</p>
+
+<h2>9. Liên hệ</h2>
+<p>Huỳnh Thanh Huấn, nhà phát triển IQ Lab · <a href="mailto:thanhhuan1990@gmail.com">thanhhuan1990@gmail.com</a></p>
+<footer><a href="./">Quyền riêng tư</a> · <a href="terms.html">Điều khoản</a> · <a href="delete-account.html">Xóa tài khoản</a> · Liên hệ: <a href="mailto:thanhhuan1990@gmail.com">thanhhuan1990@gmail.com</a></footer>
+</main>
+</body>
+</html>
