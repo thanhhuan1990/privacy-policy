@@ -27,41 +27,47 @@
 
 <section id="vi">
 <h1>Chính sách quyền riêng tư – Sổ Chi Tiêu</h1>
-<div class="meta">Ứng dụng: Sổ Chi Tiêu (com.huanhuynh.sochitieu) · Có hiệu lực từ: 31/10/2026</div>
+<div class="meta">Ứng dụng: Sổ Chi Tiêu (com.huanhuynh.sochitieu) trên Android và iOS · Cập nhật: 14/12/2026</div>
 
 <p>Chính sách này giải thích ứng dụng <b>Sổ Chi Tiêu</b> ("ứng dụng", "chúng tôi") thu thập, sử dụng và chia sẻ dữ liệu như thế nào.</p>
 
 <h2>1. Dữ liệu tài chính bạn nhập</h2>
 <p>Gồm: ví/tài khoản (tên, loại, số dư ban đầu), giao dịch thu/chi/chuyển khoản (số tiền, danh mục, ghi chú, thời gian), ngân sách, khoản vay/nợ (tên người cho vay/đi vay do bạn nhập, số tiền gốc, lãi suất nếu có, hạn trả, lịch sử thu nợ/trả nợ), giao dịch định kỳ và cài đặt.</p>
-<p>Khi bạn bấm <b>Chia sẻ</b> ở một khoản nợ, ứng dụng chỉ tạo đoạn văn bản nhắc nợ và mở bảng chia sẻ của Android; bạn tự chọn ứng dụng và người nhận. Chúng tôi không tự gửi tin nhắn cho ai.</p>
+<p>Khi bạn bấm <b>Chia sẻ</b> ở một khoản nợ, ứng dụng chỉ tạo đoạn văn bản nhắc nợ và mở bảng chia sẻ của hệ điều hành; bạn tự chọn ứng dụng và người nhận. Chúng tôi không tự gửi tin nhắn cho ai.</p>
 <p><b>Mặc định, dữ liệu chỉ lưu trên thiết bị của bạn.</b> Ứng dụng không kết nối với tài khoản ngân hàng và không yêu cầu số tài khoản, số thẻ hay mật khẩu ngân hàng.</p>
 
 <h2>2. Đồng bộ và chia sẻ (tùy chọn)</h2>
-<p>Nếu bạn chọn đăng nhập bằng Google để đồng bộ hoặc chia sẻ sổ:</p>
+<p>Nếu bạn chọn đăng nhập bằng <b>Apple</b> hoặc <b>Google</b> để đồng bộ, khôi phục khi đổi máy hoặc chia sẻ sổ:</p>
 <ul>
-<li>Chúng tôi nhận từ Google: <b>địa chỉ email, tên hiển thị và mã người dùng</b> (qua Firebase Authentication).</li>
-<li>Dữ liệu tài chính của các sổ được lưu trên <b>Firebase Realtime Database</b> (Google Cloud) để đồng bộ giữa các thiết bị của bạn.</li>
+<li>Chúng tôi nhận từ Apple/Google: <b>địa chỉ email (với Apple có thể là email ẩn danh do Apple chuyển tiếp), tên hiển thị và mã người dùng</b> (qua Firebase Authentication).</li>
+<li>Dữ liệu tài chính của các sổ được lưu trên <b>Cloud Firestore</b> (bản Android cũ: Firebase Realtime Database, sẽ được chép sang Firestore), thuộc Google Cloud, để đồng bộ giữa các thiết bị của bạn, kể cả giữa iPhone và Android.</li>
+<li>Trên iOS, <b>ảnh hóa đơn bạn đính kèm vào giao dịch</b> cũng được lưu cùng sổ trên Firestore khi bạn đã đăng nhập, để xem lại trên máy khác.</li>
 <li>Khi bạn chia sẻ một sổ bằng mã mời, <b>các thành viên của sổ đó xem và chỉnh sửa được dữ liệu trong sổ</b> và thấy tên/email của nhau.</li>
 <li>Quyền truy cập được giới hạn bằng quy tắc bảo mật: chỉ thành viên của sổ mới đọc/ghi được sổ đó. Dữ liệu được truyền qua kết nối mã hóa (HTTPS).</li>
 </ul>
 
 <h2>3. Quét hóa đơn, nhập bằng giọng nói, khóa ứng dụng</h2>
-<p><b>Quét hóa đơn</b>: ảnh bạn chụp/chọn được nhận dạng chữ <b>ngay trên máy</b> bằng Google ML Kit; ảnh không được tải lên máy chủ của chúng tôi và không được lưu lại. <b>Nhập bằng giọng nói</b>: dùng dịch vụ nhận dạng giọng nói của hệ thống Android (do Google hoặc nhà sản xuất máy cung cấp); ứng dụng chỉ nhận văn bản kết quả. <b>Khóa vân tay/khuôn mặt</b>: do hệ điều hành xử lý, ứng dụng không nhận dữ liệu sinh trắc học.</p>
+<p><b>Quét hóa đơn</b>: chữ trên ảnh được nhận dạng <b>ngay trên máy</b> (Android: Google ML Kit; iOS: Apple Vision). Ảnh chỉ được lưu nếu bạn đính kèm vào giao dịch; khi đã đăng nhập trên iOS, ảnh đính kèm được đồng bộ như mục 2. <b>Nhập bằng giọng nói</b>: dùng dịch vụ nhận dạng giọng nói của hệ điều hành (Android: Google hoặc nhà sản xuất máy; iOS: Apple Speech, chạy trên máy khi iPhone hỗ trợ, nếu không âm thanh được Apple xử lý theo chính sách của Apple); ứng dụng chỉ nhận văn bản kết quả và không lưu âm thanh. <b>Ghi chép bằng trò chuyện</b> trên iOS dùng mô hình Apple Intelligence chạy trên máy khi có. <b>Khóa vân tay/Face ID</b>: do hệ điều hành xử lý, ứng dụng không nhận dữ liệu sinh trắc học.</p>
+
+<h2>3a. Mua trong ứng dụng (iOS)</h2>
+<p>Gói Premium (gói năm tự gia hạn hoặc mua một lần) được thanh toán qua App Store. Apple xử lý thanh toán; chúng tôi không nhận thông tin thẻ hay tài khoản thanh toán, chỉ nhận trạng thái gói trên máy. Firebase Analytics có thể ghi nhận sự kiện mua (sản phẩm, giá) để thống kê. Hủy gia hạn trong Cài đặt của iPhone → Apple ID → Đăng ký.</p>
 
 <h2>4. Quảng cáo, thống kê và báo lỗi</h2>
 <div class="card">
 <table>
 <tr><th>Dịch vụ</th><th>Mục đích</th><th>Dữ liệu có thể thu thập</th></tr>
-<tr><td>Google AdMob (và Google UMP)</td><td>Hiển thị và đo lường quảng cáo, chống gian lận, quản lý đồng ý</td><td>Advertising ID, địa chỉ IP, thông tin thiết bị, tương tác với quảng cáo, vị trí gần đúng suy ra từ IP</td></tr>
+<tr><td>Google AdMob (và Google UMP)</td><td>Hiển thị và đo lường quảng cáo, chống gian lận, quản lý đồng ý</td><td>Advertising ID (Android) / IDFA (iOS, chỉ khi bạn cho phép theo dõi), địa chỉ IP, thông tin thiết bị, tương tác với quảng cáo, vị trí gần đúng suy ra từ IP</td></tr>
 <tr><td>Firebase Analytics</td><td>Thống kê cách sử dụng để cải thiện ứng dụng</td><td>Sự kiện sử dụng, mã cài đặt, thông tin thiết bị, Advertising ID</td></tr>
 <tr><td>Firebase Crashlytics</td><td>Phát hiện và sửa lỗi</td><td>Nhật ký lỗi, thông tin thiết bị, phiên bản ứng dụng</td></tr>
 <tr><td>Firebase Remote Config</td><td>Điều chỉnh cấu hình (ví dụ tần suất quảng cáo)</td><td>Mã cài đặt ứng dụng</td></tr>
+<tr><td>Firebase App Check (iOS)</td><td>Chống truy cập trái phép vào máy chủ</td><td>Chứng thực thiết bị của Apple (App Attest)</td></tr>
 </table>
 </div>
 <p><b>Số tiền, giao dịch, ghi chú và mọi dữ liệu tài chính của bạn không bao giờ được gửi cho bên quảng cáo hay dùng để nhắm mục tiêu quảng cáo.</b> Chúng tôi không bán dữ liệu cá nhân. Tham khảo: <a href="https://policies.google.com/technologies/partner-sites">Cách Google sử dụng dữ liệu từ ứng dụng đối tác</a>, <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>.</p>
 
 <h2>5. Quyền ứng dụng sử dụng</h2>
-<p><b>Internet</b>: đồng bộ (nếu bật), tải quảng cáo, gửi thống kê/báo lỗi. <b>Thông báo</b>: cảnh báo ngân sách, nhắc hạn nợ và giao dịch định kỳ. <b>Advertising ID</b>: quảng cáo và thống kê. Ứng dụng không xin quyền danh bạ, vị trí, micro hay bộ nhớ.</p>
+<p><b>Internet</b>: đồng bộ (nếu bật), tải quảng cáo, gửi thống kê/báo lỗi. <b>Thông báo</b>: cảnh báo ngân sách, nhắc hạn nợ và giao dịch định kỳ. <b>Advertising ID</b>: quảng cáo và thống kê. Ứng dụng không xin quyền danh bạ hay vị trí.</p>
+<p><b>Trên iOS</b>, ứng dụng chỉ hỏi các quyền sau khi bạn dùng tính năng tương ứng: <b>Camera</b> và <b>Ảnh</b> (chụp/chọn hóa đơn), <b>Micro</b> và <b>Nhận dạng giọng nói</b> (nhập bằng giọng nói), <b>Face ID</b> (khóa sổ), <b>Theo dõi ứng dụng (ATT)</b> (quảng cáo cá nhân hóa – từ chối thì quảng cáo vẫn hiện nhưng không dùng IDFA). Đổi lựa chọn bất cứ lúc nào trong Cài đặt của iPhone.</p>
 
 <h2>6. Lưu giữ và lựa chọn của bạn</h2>
 <p>Dữ liệu trên máy tồn tại đến khi bạn xóa trong ứng dụng, gỡ ứng dụng hoặc xóa dữ liệu ứng dụng. Dữ liệu đám mây tồn tại đến khi bạn xóa sổ hoặc xóa tài khoản (xem mục 8). Bạn có thể xuất dữ liệu ra CSV hoặc sao lưu JSON bất cứ lúc nào. Nếu bạn ở EEA, Anh, Thụy Sĩ hoặc khu vực có quy định tương tự, ứng dụng sẽ hỏi đồng ý trước khi dùng dữ liệu cho quảng cáo cá nhân hóa; đổi lựa chọn trong <b>Cài đặt → Quyền riêng tư &amp; quảng cáo</b>.</p>
@@ -77,38 +83,42 @@
 
 <section id="delete">
 <h1>Xóa tài khoản và dữ liệu</h1>
-<p><b>Trong ứng dụng:</b> Cài đặt → Đồng bộ &amp; chia sẻ → <b>Xóa tài khoản &amp; dữ liệu đám mây</b> → xác nhận. Khi xóa:</p>
+<p><b>Trong ứng dụng:</b> Android: Cài đặt → Đồng bộ &amp; chia sẻ → <b>Xóa tài khoản &amp; dữ liệu đám mây</b>. iOS: tab Khác → Đồng bộ &amp; chia sẻ → <b>Xoá tài khoản &amp; dữ liệu cloud</b> (đăng nhập Apple/Google lại để xác nhận). Khi xóa:</p>
 <ul>
-<li>Tài khoản đăng nhập (email, tên, mã người dùng) bị xóa khỏi Firebase Authentication.</li>
+<li>Tài khoản đăng nhập (email, tên, mã người dùng) bị xóa khỏi Firebase Authentication; với đăng nhập Apple, quyền truy cập của ứng dụng vào Apple ID của bạn cũng được thu hồi.</li>
 <li>Các sổ bạn sở hữu mà không còn thành viên khác bị xóa vĩnh viễn khỏi đám mây. Nếu sổ còn thành viên khác, quyền sở hữu được chuyển cho một thành viên khác và dữ liệu sổ vẫn còn cho họ.</li>
 <li>Bạn bị xóa khỏi các sổ được chia sẻ, các mã mời bạn tạo bị xóa.</li>
-<li>Dữ liệu trên máy được giữ lại, trừ khi bạn chọn "Xóa cả dữ liệu trên máy này".</li>
+<li>Dữ liệu trên máy được giữ lại, trừ khi bạn chọn xóa cả dữ liệu trên máy.</li>
 </ul>
-<p><b>Không truy cập được ứng dụng?</b> Gửi email từ địa chỉ Google đã đăng nhập tới <a href="mailto:thanhhuan1990@gmail.com?subject=X%C3%B3a%20t%C3%A0i%20kho%E1%BA%A3n%20S%E1%BB%95%20Chi%20Ti%C3%AAu">thanhhuan1990@gmail.com</a> với tiêu đề "Xóa tài khoản Sổ Chi Tiêu". Chúng tôi sẽ xóa tài khoản và dữ liệu đám mây trong vòng 30 ngày. Dữ liệu thống kê/báo lỗi ẩn danh do Firebase lưu theo thời hạn mặc định của Google.</p>
-<p><b>Delete your account (English):</b> In the app go to Settings → Sync &amp; sharing → "Xóa tài khoản &amp; dữ liệu đám mây" and confirm. Or email <a href="mailto:thanhhuan1990@gmail.com">thanhhuan1990@gmail.com</a> from your signed-in Google address with the subject "Delete Sổ Chi Tiêu account"; we delete the account and its cloud data within 30 days. Books you own that still have other members are transferred to another member.</p>
+<p><b>Không truy cập được ứng dụng?</b> Gửi email từ địa chỉ Apple/Google đã đăng nhập tới <a href="mailto:thanhhuan1990@gmail.com?subject=X%C3%B3a%20t%C3%A0i%20kho%E1%BA%A3n%20S%E1%BB%95%20Chi%20Ti%C3%AAu">thanhhuan1990@gmail.com</a> với tiêu đề "Xóa tài khoản Sổ Chi Tiêu". Chúng tôi sẽ xóa tài khoản và dữ liệu đám mây trong vòng 30 ngày. Dữ liệu thống kê/báo lỗi ẩn danh do Firebase lưu theo thời hạn mặc định của Google.</p>
+<p><b>Delete your account (English):</b> Android: Settings → Sync &amp; sharing → "Xóa tài khoản &amp; dữ liệu đám mây". iOS: More tab → Sync &amp; sharing → "Xoá tài khoản &amp; dữ liệu cloud" (re-sign in with Apple/Google to confirm; the Apple sign-in token is revoked). Or email <a href="mailto:thanhhuan1990@gmail.com">thanhhuan1990@gmail.com</a> from your signed-in Apple/Google address with the subject "Delete Sổ Chi Tiêu account"; we delete the account and its cloud data within 30 days. Books you own that still have other members are transferred to another member.</p>
 </section>
 
 <hr>
 
 <section id="en">
 <h1>Privacy Policy – Sổ Chi Tiêu</h1>
-<div class="meta">App: Sổ Chi Tiêu – Expense Tracker (com.huanhuynh.sochitieu) · Effective date: October 31, 2026</div>
+<div class="meta">App: Sổ Chi Tiêu – Expense Tracker (com.huanhuynh.sochitieu) for Android and iOS · Updated: December 14, 2026</div>
 
 <h2>1. Financial data you enter</h2>
 <p>Wallets (name, type, opening balance), income/expense/transfer transactions (amount, category, note, time), budgets, loans/debts (the lender/borrower name you type, principal, optional interest rate, due date, repayment history), recurring transactions and settings. <b>By default this data is stored only on your device.</b> The app does not connect to bank accounts and never asks for bank account numbers, card numbers or banking passwords.</p>
-<p>When you tap <b>Share</b> on a debt, the app only creates a reminder text and opens the Android share sheet; you choose the app and recipient. We never send messages on your behalf.</p>
+<p>When you tap <b>Share</b> on a debt, the app only creates a reminder text and opens the system share sheet; you choose the app and recipient. We never send messages on your behalf.</p>
 
 <h2>2. Sync and sharing (optional)</h2>
-<p>If you sign in with Google to sync or share a book, we receive your <b>email address, display name and user ID</b> (via Firebase Authentication), and your books' financial data is stored in <b>Firebase Realtime Database</b> (Google Cloud) to sync across your devices. When you share a book with an invite code, <b>members of that book can view and edit its data</b> and see each other's name/email. Security rules restrict each book to its members; data is transmitted over HTTPS.</p>
+<p>If you sign in with <b>Apple</b> or <b>Google</b> to sync, restore on a new device or share a book, we receive your <b>email address (for Apple, possibly a private relay address), display name and user ID</b> (via Firebase Authentication), and your books' financial data is stored in <b>Cloud Firestore</b> (older Android versions: Firebase Realtime Database, migrated to Firestore) on Google Cloud to sync across your devices, including between iPhone and Android. On iOS, <b>receipt photos you attach to a transaction</b> are stored with the book in Firestore while you are signed in. When you share a book with an invite code, <b>members of that book can view and edit its data</b> and see each other's name/email. Security rules restrict each book to its members; data is transmitted over HTTPS.</p>
 
 <h2>3. Receipt scanning, voice input, app lock</h2>
-<p>Receipt photos are processed <b>on the device</b> with Google ML Kit text recognition and are not uploaded to our servers or stored. Voice input uses the Android system speech recognizer; the app only receives the resulting text. Biometric lock is handled by the operating system; the app never receives biometric data.</p>
+<p>Receipt text is recognized <b>on the device</b> (Android: Google ML Kit; iOS: Apple Vision). Photos are kept only if you attach them to a transaction (synced on iOS as described above). Voice input uses the operating system's speech recognizer (on iOS, on-device when supported, otherwise processed by Apple under Apple's policy); the app only receives the resulting text and does not keep audio. Chat entry on iOS uses on-device Apple Intelligence models when available. Biometric lock is handled by the operating system; the app never receives biometric data.</p>
+
+<h2>3a. In-app purchases (iOS)</h2>
+<p>Premium (auto-renewing yearly plan or one-time purchase) is paid through the App Store. Apple processes payment; we never receive card or payment account details, only the plan status on the device. Firebase Analytics may record purchase events (product, price) for statistics. Manage or cancel the subscription in iPhone Settings → Apple ID → Subscriptions.</p>
 
 <h2>4. Ads, analytics and crash reporting</h2>
-<p>The app uses Google AdMob/UMP (ads, measurement, fraud prevention, consent), Firebase Analytics (usage statistics), Firebase Crashlytics (crash logs) and Firebase Remote Config (configuration). These may collect the Advertising ID, IP address, device information, app interactions and crash logs. <b>Your amounts, transactions, notes and other financial data are never shared with advertisers or used for ad targeting.</b> We do not sell personal data. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>.</p>
+<p>The app uses Google AdMob/UMP (ads, measurement, fraud prevention, consent), Firebase Analytics (usage statistics), Firebase Crashlytics (crash logs) and Firebase Remote Config (configuration) and, on iOS, Firebase App Check (Apple App Attest, abuse prevention). These may collect the Advertising ID (Android) or IDFA (iOS, only if you allow tracking), IP address, device information, app interactions and crash logs. <b>Your amounts, transactions, notes and other financial data are never shared with advertisers or used for ad targeting.</b> We do not sell personal data. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>.</p>
 
 <h2>5. Permissions</h2>
-<p>Internet (sync if enabled, ads, analytics/crash reports), Notifications (budget alerts, debt and recurring reminders), Advertising ID. The app does not request contacts, location, microphone or storage permissions.</p>
+<p>Internet (sync if enabled, ads, analytics/crash reports), Notifications (budget alerts, debt and recurring reminders), Advertising ID. The app does not request contacts or location.</p>
+<p><b>On iOS</b> the app asks only when you use the related feature: <b>Camera</b> and <b>Photos</b> (receipts), <b>Microphone</b> and <b>Speech Recognition</b> (voice input), <b>Face ID</b> (app lock), <b>App Tracking Transparency</b> (personalized ads; if you decline, ads still show without the IDFA). Change these any time in iPhone Settings.</p>
 
 <h2>6. Retention and your choices</h2>
 <p>On-device data stays until you delete it, uninstall the app or clear app data. Cloud data stays until you delete the book or your account (see <a href="#delete">Delete account</a>). You can export to CSV or back up to JSON at any time. Users in the EEA, UK, Switzerland and similar regions are asked for consent before personalized ads; change it in Settings → Privacy &amp; ads.</p>
